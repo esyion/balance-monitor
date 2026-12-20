@@ -4,7 +4,7 @@
   "description": "monitor balance of api",
   "main": "./out/main/index.js",
   "author": "qingbo.my@gmail.com",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/esyion/balance-monitor.git"
