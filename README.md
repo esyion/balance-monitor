@@ -14,7 +14,7 @@
     <img src="https://img.shields.io/badge/Electron-39.2.6-47848F?style=flat-square" alt="Electron">
     <img src="https://img.shields.io/badge/React-19.2.1-61DAFB?style=flat-square" alt="React">
     <img src="https://img.shields.io/badge/TypeScript-5.9.3-3178C6?style=flat-square" alt="TypeScript">
-    <img src="https://img.shields.io/badge/许可证-MIT-yellow?style=flat-square" alt="许可证">
+    <img src="https://img.shields.io/badge/许可证-MITNC--1.0-yellow?style=flat-square" alt="许可证">
   </p>
 
   <p>
